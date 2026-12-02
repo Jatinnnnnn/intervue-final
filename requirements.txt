@@ -1,0 +1,10 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.18,<1
+PyMuPDF>=1.24,<2
+httpx>=0.27,<1
+python-dotenv>=1,<2
+email-validator>=2,<3
+pytest>=8,<10
+# Database layer: ORM over the built-in SQLite database (no database server to install)
+SQLAlchemy>=2.0,<3
