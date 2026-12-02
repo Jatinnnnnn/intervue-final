@@ -17,7 +17,7 @@ services:
       - key: OPENROUTER_MODEL
         value: google/gemma-4-31b-it:free
       - key: OPENROUTER_FALLBACK_MODELS
-        value: baidu/ernie-5.5-flash-preview:free,nvidia/nemotron-3.5-super-vl:free,google/gemma-4-26b-a4b-it:free
+                value: baidu/ernie-5.5-flash-preview:free,nvidia/nemotron-3.5-super-vl:free
       - key: COOKIE_SECURE
         value: "true"
       - key: COOKIE_SAMESITE
